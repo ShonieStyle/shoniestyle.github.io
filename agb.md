@@ -15,7 +15,7 @@ Stand: Dezember 2026
 
 ### § 1 Geltungsbereich und Vertragspartner
 
-(1) Diese Allgemeinen Geschäftsbedingungen (AGB) gelten für alle Verträge über den Kauf digitaler Inhalte (insbesondere Schnittmuster für Puppenkleidung sowie ggf. künftig für Menschen, Häkelanleitungen und dazugehörige PDF- und Foto-Anleitungen), die Verbraucher (§ 13 BGB) oder Unternehmer (§ 14 BGB) über meine Online-Shops auf den Plattformen **Payhip** ([https://payhip.com/ShonieStylePattern]) und **Etsy** ([https://www.etsy.com/shop/ShonieStylePattern]) abschließen.
+(1) Diese Allgemeinen Geschäftsbedingungen (AGB) gelten für alle Verträge über den Kauf digitaler Inhalte (insbesondere Schnittmuster für Puppenkleidung sowie ggf. künftig für Menschen, Häkelanleitungen und dazugehörige PDF- und Foto-Anleitungen), die Verbraucher (§ 13 BGB) oder Unternehmer (§ 14 BGB) über meine Online-Shops auf den Plattformen **Payhip** https://payhip.com/ShonieStylePattern und **Etsy** https://www.etsy.com/shop/ShonieStylePattern abschließen.
 
 (2) Vertragspartnerin für den Kaufvertrag über die digitalen Inhalte ist:
 
@@ -26,7 +26,7 @@ Emsdettener Straße 10
 Deutschland
 E-Mail: olga.shoniestyle@gmail.com
 
-Weitere Pflichtangaben finden Sie in meinem Impressum: [(https://shoniestyle.github.io/impressum/)]
+Weitere Pflichtangaben finden Sie in meinem Impressum: https://shoniestyle.github.io/impressum/
 
 (3) Bei Käufen über Etsy gelten ergänzend die Nutzungsbedingungen der Plattform Etsy (Betreiberin in Europa: Etsy Ireland UC). Bei Käufen über Payhip gelten ergänzend die Nutzungsbedingungen von Payhip (Payhip Limited).
 
