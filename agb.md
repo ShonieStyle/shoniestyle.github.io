@@ -69,7 +69,7 @@ Weitere Pflichtangaben finden Sie in meinem Impressum: https://shoniestyle.githu
 
 ### § 7 Widerrufsrecht bei digitalen Inhalten
 
-(1) Verbraucher haben grundsätzlich ein 14-tägiges Widerrufsrecht. Einzelheiten sowie das Muster-Widerrufsformular finden Sie in meiner Widerrufsbelehrung: [https://ваш-сайт/widerrufsbelehrung]. Die elektronische Widerrufsfunktion gemäß § 356a BGB finden Sie hier: [https://ваш-сайт/widerruf].
+(1) Verbraucher haben grundsätzlich ein 14-tägiges Widerrufsrecht. Einzelheiten sowie das Muster-Widerrufsformular finden Sie in meiner Widerrufsbelehrung: https://shoniestyle.github.io/widerrufsbelehrung/. Die elektronische Widerrufsfunktion gemäß § 356a BGB finden Sie hier: https://shoniestyle.github.io/widerrufsbelehrung/.
 
 (2) **Vorzeitiges Erlöschen (§ 356 Abs. 6 Nr. 2 BGB):** Bei entgeltlichen Verträgen über die Lieferung von nicht auf einem körperlichen Datenträger befindlichen digitalen Inhalten erlischt das Widerrufsrecht vorzeitig, sobald ich mit der Ausführung des Vertrags begonnen habe, nachdem Sie ausdrücklich zugestimmt haben, dass ich mit der Ausführung des Vertrags vor Ablauf der Widerrufsfrist beginne, Sie Ihre Kenntnis davon bestätigt haben, dass Sie durch Ihre Zustimmung mit Beginn der Ausführung Ihr Widerrufsrecht verlieren, und ich Ihnen eine Vertragsbestätigung gemäß § 312f BGB auf einem dauerhaften Datenträger zur Verfügung gestellt habe.
 
