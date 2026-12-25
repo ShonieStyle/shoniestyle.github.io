@@ -26,8 +26,6 @@ E-Mail: olga.shoniestyle@gmail.com<br>
 
 mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder eine E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist.
 
-Sie können Ihr Widerrufsrecht auch online unter https://shoniestyle.github.io/widerruf/ ausüben. Wenn Sie diese Online-Funktion nutzen, übermitteln wir Ihnen auf einem dauerhaften Datenträger (z. B. durch eine E-Mail) unverzüglich eine Eingangsbestätigung mit Informationen zum Inhalt der Widerrufserklärung sowie dem Datum und der Uhrzeit ihres Eingangs.
-
 Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.
 
 ### Folgen des Widerrufs
@@ -74,4 +72,4 @@ Diese Widerrufsbelehrung gilt für Verträge, die über meinen **Payhip-Shop** (
 
 ### English Summary (for convenience only)
 
-The legally binding German text above governs for compliance with German law. Consumers generally have a 14-day right of withdrawal from the day the contract is concluded. You may withdraw by clear statement (e.g., email or post), using the model withdrawal form above, or via the online withdrawal function at https://shoniestyle.github.io/widerruf/ (which promptly confirms receipt with date, time, and contents). **Important for digital downloads:** for paid digital content not supplied on a physical medium (PDF sewing/crochet patterns and tutorials), the right of withdrawal expires early once performance begins after you have expressly consented to immediate delivery during the withdrawal period, confirmed that you lose your right of withdrawal once performance starts, and received contract confirmation on a durable medium (§ 356 (6) No. 2 BGB). This applies to purchases via both Payhip and Etsy.
+The legally binding German text above governs for compliance with German law. Consumers generally have a 14-day right of withdrawal from the day the contract is concluded. You may withdraw by clear statement (e.g., email or post) or by using the model withdrawal form above. **Important for digital downloads:** for paid digital content not supplied on a physical medium (PDF sewing/crochet patterns and tutorials), the right of withdrawal expires early once performance begins after you have expressly consented to immediate delivery during the withdrawal period, confirmed that you lose your right of withdrawal once performance starts, and received contract confirmation on a durable medium (§ 356 (6) No. 2 BGB). This applies to purchases via both Payhip and Etsy.
