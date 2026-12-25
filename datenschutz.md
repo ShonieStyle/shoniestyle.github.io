@@ -118,7 +118,7 @@ Der Nutzung von im Rahmen der Impressumspflicht veröffentlichten Kontaktdaten z
 ## 4. Datenerfassung auf dieser Website
 
 ### Cookies
-Unsere Website verwendet keine Cookies oder vergleichbare Tracking-Technologien. Es werden keine Informationen auf Ihrem Endgerät gespeichert oder ausgelesen, die eine Zustimmung nach der DSGVO oder dem TDDDG erforderlich machen würden.
+Diese Website (GitHub Pages) verwendet keine Cookies oder vergleichbare Tracking-Technologien. Es werden auf dieser Seite keine Informationen auf Ihrem Endgerät gespeichert oder ausgelesen, die eine Zustimmung nach der DSGVO oder dem TDDDG erforderlich machen würden. Bitte beachten Sie, dass die externen Verkaufsplattformen Etsy und Payhip auf ihren eigenen Domains Cookies einsetzen können (siehe Abschnitt 5).
 
 ### Server-Log-Dateien
 Der Provider der Seiten (GitHub) erhebt und speichert automatisch Informationen in so genannten Server-Log-Dateien, die Ihr Browser automatisch übermittelt. Dies sind:
@@ -133,8 +133,8 @@ Eine Zusammenführung dieser Daten mit anderen Datenquellen wird nicht vorgenomm
 
 Die Erfassung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Der Websitebetreiber hat ein berechtigtes Interesse an der technisch fehlerfreien Darstellung und der Optimierung seiner Website – hierzu müssen die Server-Log-Files erfasst werden.
 
-### Anfrage per E-Mail, Telefon oder Telefax
-Wenn Sie uns per E-Mail, Telefon oder Telefax kontaktieren, wird Ihre Anfrage inklusive aller daraus hervorgehenden personenbezogenen Daten (Name, Anfrage) zum Zwecke der Bearbeitung Ihres Anliegens bei uns gespeichert und verarbeitet. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.
+### Anfrage per E-Mail
+Wenn Sie uns per E-Mail wird Ihre Anfrage inklusive aller daraus hervorgehenden personenbezogenen Daten (Name, Anfrage) zum Zwecke der Bearbeitung Ihres Anliegens bei uns gespeichert und verarbeitet. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.
 
 Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, sofern Ihre Anfrage mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung vorvertraglicher Maßnahmen erforderlich ist. In allen übrigen Fällen beruht die Verarbeitung auf unserem berechtigten Interesse an der effektiven Bearbeitung der an uns gerichteten Anfragen (Art. 6 Abs. 1 lit. f DSGVO) oder auf Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) sofern diese abgefragt wurde; die Einwilligung ist jederzeit widerrufbar.
 
@@ -145,7 +145,21 @@ Die von Ihnen an uns per Kontaktanfragen übersandten Daten verbleiben bei uns, 
 ## 5. Plugins und Tools
 
 ### Google Fonts (lokales Hosting)
+
 Diese Seite nutzt zur einheitlichen Darstellung von Schriftarten so genannte Google Fonts, die von Google bereitgestellt werden. Die Google Fonts sind lokal installiert. Eine Verbindung zu Servern von Google findet dabei nicht statt. Weitere Informationen zu Google Fonts finden Sie unter https://developers.google.com/fonts/faq und in der Datenschutzerklärung von Google: https://policies.google.com/privacy?hl=de.
 
-### Verlinkung auf Etsy
-Auf dieser Website befinden sich Verlinkungen zu unserem Shop auf der Plattform Etsy. Wenn Sie diese Links anklicken, verlassen Sie unsere Website. Bitte beachten Sie, dass für die Datenverarbeitung auf Etsy allein die Etsy Ireland UC (66/67 Great Strand Street, Dublin 1, Irland) verantwortlich ist. Die Datenschutzerklärung von Etsy finden Sie unter: https://www.etsy.com/legal/privacy.
+### Online-Shops und Bestellabwicklung (Etsy & Payhip)
+
+Der Verkauf meiner digitalen Schnittmuster und Anleitungen erfolgt nicht direkt auf dieser Website, sondern über externe Plattformen (Etsy und Payhip). Diese Website enthält Verlinkungen dorthin. Wenn Sie einen Link anklicken, verlassen Sie diese Website. Bei einem Kauf über diese Plattformen erhalte ich als Verkäuferin die für die Bestellabwicklung, Kundenbetreuung und gesetzliche Buchführung erforderlichen Daten (insbesondere Name, E-Mail-Adresse, Land, Bestell- und Zahlungsinformationen bzw. Rechnungsdaten). Rechtsgrundlagen hierfür sind die Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO) sowie die Erfüllung gesetzlicher Aufbewahrungs- und Steuerpflichten (Art. 6 Abs. 1 lit. c DSGVO; insbesondere 8 Jahre für Buchungsbelege gemäß § 257 Abs. 4 HGB, § 147 Abs. 3 AO bzw. 6 Jahre für Geschäftsbriefe und 10 Jahre für Jahresabschlüsse/Bücher). Newsletter oder Werbe-E-Mails werden von mir nicht versendet.
+
+### Etsy
+
+Für den europäischen Raum ist Anbieterin der Plattform Etsy die Etsy Ireland UC, 5th Floor, One Le Pole Square, Ship Street Great, Dublin 8, Irland (eine Tochtergesellschaft der Etsy, Inc., USA). Etsy verarbeitet personenbezogene Daten (z. B. Konto-, Bestell-, Zahlungs- und Nutzungsdaten sowie Cookies) in eigener datenschutzrechtlicher Verantwortlichkeit, unter anderem auch in den USA. Weitere Informationen finden Sie in der Datenschutzerklärung von Etsy: https://www.etsy.com/legal/privacy/
+
+### Payhip
+
+Anbieterin der Plattform Payhip ist die Payhip Limited, 1st Floor, 2 Woodberry Grove, London, N12 0DR, Vereinigtes Königreich (E-Mail: privacy@payhip.com). Payhip verarbeitet personenbezogene Daten im Rahmen der Bereitstellung des Shops, der Auslieferung digitaler Downloads, der steuerlichen Abwicklung sowie ggf. notwendiger technischer Cookies. Für Datenübermittlungen in das Vereinigte Königreich besteht ein Angemessenheitsbeschluss der Europäischen Kommission (erneuert am 19. Dezember 2025). Weitere Informationen finden Sie in der Datenschutzerklärung von Payhip: https://payhip.com/privacy
+
+### Zahlungsdienstleister auf Payhip (PayPal)
+
+Bei Käufen über meinen Payhip-Shop erfolgt die Zahlungsabwicklung über den eigenständig verantwortlichen Zahlungsdienstleister PayPal (ich erhalte keine vollständigen Kreditkarten- oder Bankzugangsdaten). Für Kunden in Europa ist die PayPal (Europe) S.à r.l. et Cie, S.C.A., 22–24 Boulevard Royal, L-2449 Luxemburg verantwortlich. PayPal verarbeitet Zahlungs- und Transaktionsdaten (ggf. auch zur Betrugsprävention und im Rahmen konzerninterner Übermittlungen, z. B. in die USA). Weitere Informationen finden Sie in der Datenschutzerklärung von PayPal: https://www.paypal.com/de/legalhub/paypal/privacy-full
