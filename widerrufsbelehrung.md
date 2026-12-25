@@ -7,12 +7,6 @@ lead: Informationen zum Widerruf bei digitalen Inhalten. / Cancellation policy f
 permalink: /widerrufsbelehrung/
 ---
 
-## Widerrufsbelehrung / Cancellation Policy
-
-Informationen zum Widerruf bei digitalen Inhalten. / Information on the right of withdrawal for digital downloads.
-
-Stand: Dezember 2026
-
 **Hinweis:** Das gesetzliche Widerrufsrecht steht ausschließlich Verbrauchern im Sinne des § 13 BGB zu (nicht Unternehmern gemäß § 14 BGB).
 
 ### Widerrufsrecht
