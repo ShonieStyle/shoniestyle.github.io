@@ -7,7 +7,7 @@ lead: Pflichtangaben gemäß deutschem Recht. / The following legal notice is pr
 permalink: /impressum/
 ---
 
-### Angaben gemäß § 5 TMG / Information according to § 5 TMG
+### Angaben gemäß § 5 DDG / Information according to § 5 DDG
 **Olga Smirnova**<br>
 c/o POSTFLEX PFX-367-460<br>
 Emsdettener Straße 10<br>
