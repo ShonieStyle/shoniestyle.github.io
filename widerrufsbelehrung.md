@@ -56,9 +56,9 @@ Diese Widerrufsbelehrung gilt für Verträge, die über meinen **Payhip-Shop** (
 
 – An: Olga Smirnova, c/o POSTFLEX PFX-367-460, Emsdettener Straße 10, 48268 Greven, Deutschland, E-Mail: olga.shoniestyle@gmail.com
 
-– Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*)/die Erbringung der folgenden Dienstleistung (*)
+– Hiermit widerrufe(n) ich/wir (\*) den von mir/uns (\*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (\*)/die Erbringung der folgenden Dienstleistung (\*)
 
-– Bestellt am (*)/erhalten am (*)
+– Bestellt am (\*)/erhalten am (\*)
 
 – Name des/der Verbraucher(s)
 
