@@ -7,23 +7,20 @@ lead: Allgemeine Geschäftsbedingungen. / The following terms and conditions are
 permalink: /agb/
 ---
 
-## AGB / Terms & Conditions
-
 Allgemeine Geschäftsbedingungen. / The following terms and conditions are provided in German to comply with local regulations.
 
-Stand: Dezember 2026
 
 ### § 1 Geltungsbereich und Vertragspartner
 
-(1) Diese Allgemeinen Geschäftsbedingungen (AGB) gelten für alle Verträge über den Kauf digitaler Inhalte (insbesondere Schnittmuster für Puppenkleidung sowie ggf. künftig für Menschen, Häkelanleitungen und dazugehörige PDF- und Foto-Anleitungen), die Verbraucher (§ 13 BGB) oder Unternehmer (§ 14 BGB) über meine Online-Shops auf den Plattformen **Payhip** https://payhip.com/ShonieStylePattern und **Etsy** https://www.etsy.com/shop/ShonieStylePattern abschließen.
+(1) Diese Allgemeinen Geschäftsbedingungen (AGB) gelten für alle Verträge über den Kauf digitaler Inhalte (insbesondere Schnittmuster für Puppenkleidung sowie ggf. künftig für Menschen, Häkelanleitungen und dazugehörige PDF- und Foto-Anleitungen), die Verbraucher (§ 13 BGB) oder Unternehmer (§ 14 BGB) über meine Online-Shops auf den Plattformen **Payhip** (https://payhip.com/ShonieStylePattern) und **Etsy** (https://www.etsy.com/shop/ShonieStylePattern) abschließen.
 
 (2) Vertragspartnerin für den Kaufvertrag über die digitalen Inhalte ist:
 
-Olga Smirnova (ShonieStylePattern)
-c/o POSTFLEX PFX-367-460
-Emsdettener Straße 10
-48268 Greven
-Deutschland
+Olga Smirnova (ShonieStylePattern)<br>
+c/o POSTFLEX PFX-367-460<br>
+Emsdettener Straße 10<br>
+48268 Greven<br>
+Deutschland<br>
 E-Mail: olga.shoniestyle@gmail.com
 
 Weitere Pflichtangaben finden Sie in meinem Impressum: https://shoniestyle.github.io/impressum/
@@ -58,7 +55,7 @@ Weitere Pflichtangaben finden Sie in meinem Impressum: https://shoniestyle.githu
 
 (1) **Payhip:** Die Zahlung erfolgt über **PayPal** (eigenständiger Zahlungsdienstleister PayPal (Europe) S.à r.l. et Cie, S.C.A.).
 
-(2) **Etsy:** Die Zahlung erfolgt über **Etsy Payments** (Abwicklung über Etsy Ireland UC bzw. bei Zahlungen in USD oder CAD über Etsy, Inc.) mit den dort jeweils angebotenen Zahlungsmethoden.
+(2) **Etsy:** Die Zahlung erfolgt über **Etsy Payments** (im EWR bereitgestellt über Etsy Ireland UC und – für Verkäuferauszahlungen – Etsy Payments Ireland Limited) mit den dort jeweils angebotenen Zahlungsmethoden.
 
 (3) Die digitalen Dateien stehen unmittelbar nach Zahlungsbestätigung als Download zur Verfügung (bei Payhip über einen Link auf der Bestätigungsseite und per E-Mail; bei Etsy im Etsy-Konto unter „Käufe und Bewertungen“ sowie per E-Mail). Bitte prüfen Sie ggf. Ihren Spam-Ordner. Bei technischen Problemen oder abgelaufenen Download-Links wenden Sie sich bitte per E-Mail an mich.
 
@@ -86,4 +83,20 @@ Es gelten die gesetzlichen Bestimmungen zur Mängelhaftung für digitale Produkt
 
 ### § 9 Haftung und Markenhinweis
 
-(1) Ich hafte unbeschränkt
+(1) Ich hafte unbeschränkt bei Vorsatz und grober Fahrlässigkeit sowie bei Verletzung von Leben, Körper oder Gesundheit. Bei leicht fahrlässiger Verletzung wesentlicher Vertragspflichten (Kardinalpflichten) ist die Haftung auf den vertragstypischen, vorhersehbaren Schaden begrenzt. Zwingende gesetzliche Vorschriften (insbesondere nach dem Produkthaftungsgesetz) bleiben unberührt.
+
+(2) In Produktbeschreibungen genannte Markennamen (z. B. Mattel, MGA Entertainment, Obitsu, Takara Tomy) dienen ausschließlich zur Beschreibung der Passform und Kompatibilität. Mein Shop steht in keiner geschäftlichen Verbindung zu diesen Markenherstellern.
+
+### § 10 Streitbeilegung und Schlussbestimmungen
+
+(1) Ich bin nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen (§ 36 VSBG).
+
+(2) Es gilt das Recht der Bundesrepublik Deutschland unter Ausschluss des UN-Kaufrechts (CISG). Bei Verbrauchern gilt diese Rechtswahl nur insoweit, als dadurch der Schutz zwingender Bestimmungen des Rechts des Staates Ihres gewöhnlichen Aufenthalts nicht entzogen wird.
+
+(3) Sollte eine Bestimmung dieser AGB ganz oder teilweise unwirksam sein, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt.
+
+---
+
+### English Summary (for convenience only)
+
+The legally binding German version above governs for compliance with German law. Digital PDF patterns, crochet patterns, and tutorials (no physical shipping) are sold by Olga Smirnova (ShonieStylePattern) via Payhip (paid via PayPal) and Etsy (paid via Etsy Payments). Unless expressly stated otherwise in the respective product description, all digital patterns and tutorials are provided in English only (exact language and crochet terminology, e.g., US or UK terms, are listed on each product page). As a German small business (§ 19 UStG), I do not charge German VAT; where legally required (e.g., EU, UK, US, and parts of Canada), Payhip or Etsy may calculate and collect applicable VAT or local sales tax at checkout. You receive a personal-use license and may sell finished handmade items in small quantities, but mass production, sharing, or reselling the files is prohibited. Statutory warranty rights for defective digital files apply. For paid digital downloads, the 14-day EU right of withdrawal expires early once performance begins after your express consent, confirmation of loss of the right, and receipt of contract confirmation (§ 356 (6) No. 2 BGB).
